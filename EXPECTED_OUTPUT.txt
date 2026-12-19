@@ -1,0 +1,25 @@
+SAVE THE PENNY — EXPECTED OUTPUT
+=================================
+
+Demo monthly budget: 3000.00
+The included CSV contains 10 sample expenses.
+
+Option 3 — Summary
+Total spent : 2100.00
+Money left  : 900.00
+Budget used : 70.00%
+
+Option 4 — Piggy's mood
+Piggy is Okay: Keep an eye on it.
+
+Option 5 — My badges
+Badges: First Step, Record Keeper, Smart Saver
+
+Option 6 — Pie chart
+Pie chart saved to charts/spending_by_category.png
+
+Option 0 — Save and exit
+Expenses saved. Thank you for using Save the Penny!
+
+These are sample/demo transactions, not personal financial records. The date column
+contains illustrative dates. New expenses added by the program use the current date.

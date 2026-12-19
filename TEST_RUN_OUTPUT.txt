@@ -1,0 +1,43 @@
+===== SAVE THE PIGGY =====
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Total spent : 2100.00
+Money left  : 900.00
+Budget used : 70.00%
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Piggy is Okay: Keep an eye on it.
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Badges: First Step, Record Keeper, Smart Saver
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Expenses saved. Thank you for using Save the Penny!
